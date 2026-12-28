@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiverr 零成本自由接案｜12 步開店啟動工具</title>
+  <style>
+    :root {
+      --primary: #1dbf73;
+      --primary-dark: #16995b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --danger-bg: #fef2f2;
+      --danger-border: #fecaca;
+      --danger-text: #991b1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+    .hero {
+      text-align: center;
+      padding: 28px 18px;
+      background: var(--card);
+      border-radius: 18px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      margin-bottom: 20px;
+    }
+    .tag {
+      display: inline-block;
+      background: #e6f9f0;
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.35;
+      margin: 0 0 12px;
+    }
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0 0 22px;
+    }
+    .price-box {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .price-note {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .btn-buy {
+      display: block;
+      width: 100%;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 17px;
+      padding: 15px;
+      border-radius: 12px;
+      transition: background 0.2s;
+    }
+    .btn-buy:hover { background: var(--primary-dark); }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 22px 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 14px;
+      border-left: 4px solid var(--primary);
+      padding-left: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li { margin-bottom: 8px; }
+    .proof-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin-top: 10px;
+      display: block;
+    }
+    .img-caption {
+      font-size: 12.5px;
+      color: var(--muted);
+      text-align: center;
+      margin: 6px 0 14px;
+    }
+    .notice {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger-text);
+      padding: 16px;
+      border-radius: 12px;
+      font-size: 13.5px;
+    }
+    .notice strong { display: block; margin-bottom: 6px; font-size: 14.5px; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- 首屏主視覺 -->
+    <section class="hero">
+      <div class="tag">Fiverr Level 2 賣家實戰打造</div>
+      <h1>沒一技之長、英文不好？<br>用「台灣在地優勢」開啟美金副業</h1>
+      <p class="subtitle">
+        回答 12 個引導問題，一鍵生成可直接貼上 Fiverr 後台的<strong>英文標題、三階定價、服務介紹與防身話術</strong>。
+      </p>
+      <div class="price-box">NT$ 990</div>
+      <div class="price-note">一次買斷・永久使用・手機就能操作</div>
+      <!-- 下方 href 可隨時換成你的 PAYUNi / 綠界 / Portaly 付款連結 -->
+      <a href="https://line.me/R/ti/p/@811ntmuc" target="_blank" class="btn-buy">立即購買 / 私訊領取匯款資訊 →</a>
+    </section>
+
+    <!-- 產品內容 -->
+    <section class="card">
+      <h2>你會拿到什麼？</h2>
+      <ul>
+        <li><strong>12 步開店引導工具：</strong>用問答方式盤點你在台灣的在地優勢、時間與接案邊界。</li>
+        <li><strong>一鍵組裝 AI Prompt：</strong>複製貼給 ChatGPT 或 Claude，立刻產出中英對照的完整上架包。</li>
+        <li><strong>內建防呆計算：</strong>自動考量 Fiverr 20% 平台抽成與三階定價結構（Basic / Standard / Premium）。</li>
+        <li><strong>新手防身話術包：</strong>包含第一封詢問回覆、拒絕私下交易、以及超出範圍加價報價的英文模板。</li>
+      </ul>
+    </section>
+
+    <!-- 實戰截圖區（對應你上傳到同一個 repo 的圖片檔名） -->
+    <section class="card">
+      <h2>作者真實接案紀錄</h2>
+      <p style="font-size:14px; color:var(--muted); margin-top:0;">
+        不用跟全球低價勞工拚設計或寫程式，把你在台灣的語言與地理優勢變現。
+      </p>
+      <!-- 記得確認檔名與你上傳的圖檔一致，例如 proof-1.png -->
+      <img src="proof-1.png" alt="Fiverr Level 2 賣家紀錄" class="proof-img" />
+      <div class="img-caption">▲ Fiverr 實際接案與評價紀錄</div>
+
+      <img src="proof-2.png" alt="海外買家實戰案例" class="proof-img" />
+      <div class="img-caption">▲ 協助海外買家完成台灣在地任務與代購案例</div>
+    </section>
+
+    <!-- 購買前必看：邊界與免責聲明 -->
+    <section class="card">
+      <h2>購買前請確認（服務邊界）</h2>
+      <ul>
+        <li>本工具為<strong>「0 到 1 上架原型生成器」</strong>，協助你克服英文與架構門檻，快速產出第一版 Gig。</li>
+        <li><strong>不包含</strong>真人 1 對 1 頁面健檢、代寫客製報價單（如需進階陪跑可於官方 LINE 另行預約）。</li>
+        <li><strong>不保證成交：</strong>接案成果取決於選題、回覆速度與實際執行，本工具不承諾特定收益或訂單量。</li>
+      </ul>
+
+      <div class="notice" style="margin-top:16px;">
+        <strong>數位商品免責與退費聲明</strong>
+        本商品屬於「非以有形媒介提供之數位內容或一經提供即為完成之線上服務」，依《消費者保護法》第 19 條及通訊交易解除權合理例外情事適用準則，<strong>一經交付工具連結後即不適用七天鑑賞期，售出後恕不退費</strong>。購買前請務必確認需求。
+      </div>
+    </section>
+
+    <!-- 底部 CTA -->
+    <section class="hero" style="margin-bottom:0;">
+      <p style="margin:0 0 14px; font-weight:700;">付款後請至官方 LINE（@811ntmuc）傳送訂單編號或截圖領取工具連結</p>
+      <a href="https://line.me/R/ti/p/@811ntmuc" target="_blank" class="btn-buy">前往官方 LINE 購買 / 領取 →</a>
+    </section>
+
+    <footer>
+      Kyle 的 Fiverr 接案室｜本網站與 Fiverr 官方無隸屬關係
+    </footer>
+  </div>
+</body>
+</html>
